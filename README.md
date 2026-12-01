@@ -27,6 +27,7 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 - LM-02 enwik8 (200M tokens, seed 2): valid 1.486 / test 1.482 bits per byte
 - LM-02 enwik8 (200M tokens, seed 3): valid 1.484 / test 1.482 bits per byte
 - LM-02 enwik8 (1B tokens): valid 1.421 / test 1.434 bits per byte
+- LM-02 (enwik9, 1B tokens): valid 1.248 / test 1.240 bits per byte
 - LM-05 recall `lm05v3`: 4 pairs @ 512: 0.01 (keys removed 0.02); 4 pairs @ 2048: 0.01 (keys removed 0.02); 16 pairs @ 512: 0.02 (keys removed 0.01); 16 pairs @ 2048: 0.02 (keys removed 0.02)
 - LM-06 memory update `lm06`: @512: latest 0.32, unchanged 0.02, stale 0.01; @2048: latest 0.03, unchanged 0.02, stale 0.01
 
